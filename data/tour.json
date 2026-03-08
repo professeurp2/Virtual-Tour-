@@ -1,0 +1,41 @@
+{
+    "default": {
+        "firstScene": "main_hall",
+        "sceneFadeDuration": 1200
+    },
+    "scenes": {
+        "main_hall": {
+            "title": "Atrium Principal",
+            "panorama": "https://pannellum.org/images/alma.jpg",
+            "autoLoad": true,
+            "hotspots": [
+                { "pitch": -10, "yaw": 170, "type": "scene", "text": "Laboratoire", "sceneId": "lab" }
+            ]
+        },
+        "lab": {
+            "title": "Labo Ingénierie",
+            "panorama": "https://pannellum.org/images/cerro-tololo.jpg",
+            "hotspots": [
+                { "pitch": -5, "yaw": 110, "type": "scene", "text": "Atrium", "sceneId": "main_hall" }
+            ]
+        }
+    },
+    "ui_data": {
+        "gallery": [
+            { "id": "main_hall", "title": "Atrium", "thumb": "https://pannellum.org/images/alma.jpg" },
+            { "id": "lab", "title": "Laboratoire", "thumb": "https://pannellum.org/images/cerro-tololo.jpg" }
+        ],
+        "models": [
+            { 
+                "name": "Turbine de Précision", 
+                "description": "Modèle 3D haute fidélité d'une turbine aérodynamique. Analyse de flux laminaire et contraintes thermiques.",
+                "src": "https://modelviewer.dev/shared-assets/models/Astronaut.glb"
+            },
+            { 
+                "name": "Structure Béton Armé", 
+                "description": "Détail constructif d'une liaison poutre-poteau. Visualisation des armatures et des efforts de cisaillement.",
+                "src": "https://modelviewer.dev/shared-assets/models/RobotExpressive.glb"
+            }
+        ]
+    }
+}
